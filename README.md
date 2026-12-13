@@ -127,7 +127,7 @@ Machine learning-powered product recommendations and smart bundling using Python
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atharva1479&theme=github-compact&hide_border=true" />
+<img width="95%" alt="GitHub Contributions" src="https://ghchart.rshah.org/10b981/Atharva1479" />
 
 </div>
 
