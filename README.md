@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a56db,100:10b981&height=220&section=header&text=Atharva%20Jamdar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Engineer&descSize=16&descAlignY=55&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a56db,100:10b981&height=220&section=header&text=Atharva%20Jamdar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI%20%7C%20Enterprise%20RAG&descSize=16&descAlignY=55&descAlign=50" width="100%" />
 
 <!-- Badges Row -->
 <p>
@@ -17,150 +17,94 @@
 
 <br/>
 
-<!-- About Section -->
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> &nbsp;About Me
+## About Me
+
+AI Engineer with 1.5+ years of experience building and deploying production-grade Generative AI, Agentic AI, RAG and LLM-powered enterprise solutions. I focus on intelligent automation, multi-agent systems, document intelligence, AI evaluation and reliable cloud deployment.
 
 ```yaml
 name: Atharva Jamdar
-role: Software Engineer @ IQ Innovation Hub LLP
-experience: 1+ year
+role: AI & ML Consultant @ Gauri Technologies
+experience: 1.5+ years
 location: Pune, India
 education: PG Diploma (CDAC) | B.E. Computer Engineering (AISSMS)
-
-tracks:
-  engineering:
-    - Spring Boot microservices for insurance aggregation (10+ provider APIs)
-    - REST, gRPC & GraphQL APIs across distributed systems
-    - Reduced API latency from 10,000ms to 172ms (98% improvement)
-    - Redis caching, rate limiting & fault tolerance at scale
-    
-  ai:
-    - Agentic meeting intelligence system (92%+ accuracy, 100+ sessions)
-    - LangGraph Excel chatbot with hybrid search & Cohere reranking
-    - LangChain document extraction pipeline (99% accuracy)
-    - Guardrails & hallucination reduction across GenAI services
+focus:
+  - Generative AI & Agentic AI
+  - Enterprise RAG & Hybrid Retrieval
+  - Multi-Agent Systems & Tool Calling
+  - LLM Evaluation, Observability & Guardrails
+  - Python Backend & Azure Deployment
 ```
 
-<br/>
+## Currently Working On
 
-<!-- Currently Working On -->
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="28"> &nbsp;Currently Working On
-
-<div align="center">
-<table>
-<tr>
-<td>🔧</td>
-<td><b>Enterprise Insurance Platform</b> — Scaling Spring Boot microservices with gRPC & Redis caching</td>
-</tr>
-<tr>
-<td>🤖</td>
-<td><b>Agentic AI Systems</b> — Building multi-pipeline meeting intelligence & document extraction tools</td>
-</tr>
-<tr>
-<td>🏪</td>
-<td><b>Enterprise POS System</b> — Full-stack POS with role dashboards, analytics & Razorpay integration</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
-<!-- Metrics Strip -->
-<div align="center">
-<table>
-<tr>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/98%25-10b981?style=for-the-badge" /><br/>
-<sub><b>API Latency Reduction</b></sub><br/>
-<sub>10,000ms → 172ms</sub>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/92%25+-10b981?style=for-the-badge" /><br/>
-<sub><b>AI Accuracy</b></sub><br/>
-<sub>100+ meeting sessions</sub>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/99%25-10b981?style=for-the-badge" /><br/>
-<sub><b>PDF Extraction Accuracy</b></sub><br/>
-<sub>Complex non-standard formats</sub>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/70%25-10b981?style=for-the-badge" /><br/>
-<sub><b>Failure Reduction</b></sub><br/>
-<sub>Under peak traffic load</sub>
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
+| Area | Focus |
+|:---|:---|
+| Enterprise AI Automation | Multimodal document intelligence and business process automation |
+| Production GenAI | AI-powered case classification and multi-agent orchestration |
+| AI Reliability | LLM evaluation, PII redaction, guardrails and human-in-the-loop workflows |
+| Personal AI Products | GitHired — voice-enabled career automation and interview preparation |
 
 ---
 
-<!-- What I've Shipped -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> &nbsp;Production Systems I've Built
+## Professional AI Engineering Experience
 
-<details>
-<summary><b>⚙️ Engineering Track — Enterprise Backend Systems</b></summary>
-<br/>
+### Gauri Technologies — AI & ML Consultant
+*August 2026 – Present*
 
-| System | Tech Stack | Key Metrics |
-|:---|:---|:---|
-| **Insurance Aggregation Platform** | Spring Boot · gRPC · GraphQL · Redis | 10+ provider APIs · 98% latency reduction · 5,000+ daily txns |
-| **Rate Limiting & Fault Tolerance** | Spring Boot · Redis · Circuit Breaker | 70% fewer downstream failures · 3x throughput under peak |
-| **Multi-Cloud Deployment** | Spring Profiles · Azure · AWS · GCP | Reusable libs across 3+ services · 99.9% uptime |
+- **Enterprise AI Automation:** Multimodal AI pipelines for multi-tenant SaaS, using GPT-4o Vision, Claude, Azure Document Intelligence and RAG-based correction learning for SAP and Salesforce workflows.
+- **Case Classification:** Python, FastAPI, Azure OpenAI and Salesforce Platform Events via gRPC Pub/Sub.
+- **AI Evaluation & Security:** DeepEval, Ragas, Presidio, spaCy, confidence gating, output validation and human review.
+- **Multi-Agent Systems:** Reusable orchestration with agent registry, Strategy pattern, idempotent processing and failure isolation.
+- **Cloud Deployment:** Azure Container Apps, Key Vault, Container Registry, PostgreSQL, Docker and CI/CD.
 
-</details>
+### IQ Innovation Hub LLP — Software Engineer
+*May 2025 – July 2026*
 
-<details>
-<summary><b>🤖 AI Track — Production GenAI Systems</b></summary>
-<br/>
-
-| System | Tech Stack | Key Metrics |
-|:---|:---|:---|
-| **AI Meeting Intelligence** | LangChain · LangGraph · Zoom/Teams Bot | 92%+ accuracy · 100+ sessions · 2 ingestion pipelines |
-| **Enterprise Excel Chatbot** | LangGraph · Pinecone · BM25 · Cohere | 60% fewer incorrect answers vs single-vector |
-| **PDF Extraction Pipeline** | LangChain · PDFPlumber | 99% accuracy on complex non-standard PDFs |
-| **GenAI Guardrails Layer** | FastAPI · Prompt Validation · XSS Protection | 45% fewer invalid outputs · 30% token savings |
-
-</details>
-
-<details open>
-<summary><b>🚀 Open Source Projects</b></summary>
-<br/>
-
-| Project | Tech | Highlights | Links |
-|:---|:---|:---|:---:|
-| **GitHired** | Next.js 14 · FastAPI · PostgreSQL · Ollama · Gemini · TanStack Query | AI job hunt OS — ATS scorer, mock interviews, job discovery, kanban tracker & voice AI pilot | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Atharva1479/GitHired) |
-| **GitTalk AI** | React · FastAPI · LangChain · Gemini · Pinecone | RAG chatbot for any GitHub repo · 50% faster onboarding | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Atharva1479/GitTalk-AI) [![Live](https://img.shields.io/badge/Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://git-talk-ai.vercel.app/) |
-| **PasteVault** | Next.js · Spring Boot · PostgreSQL · Bucket4j | TTL expiration · atomic view counts · rate limiting | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Atharva1479/PasteVault-Backend) [![Live](https://img.shields.io/badge/Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://paste-vault-frontend.vercel.app/) |
-| **Enterprise POS** | React · Spring Boot · MySQL · Razorpay | 3 role dashboards · real-time analytics · payment gateway | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Atharva1479) |
-| **AI E-Commerce** | Python · Django · SQLite · Scikit-learn | ML recommendations · smart bundling · 35% more engagement | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Atharva1479/AI-Ecommerce-Platform) |
-| **Hospital Management** | React · Spring Boot · MySQL · JWT | Admin/Doctor/Patient RBAC · appointment scheduling | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/HospitalManagemenSystem/CDAC_Hospital) |
-
-</details>
-
-<br/>
+- **Enterprise RAG:** LangChain, Azure OpenAI, Qdrant and Neo4j for citation-backed knowledge retrieval.
+- **Hybrid Retrieval:** Vector search, knowledge graphs, BM25, contextual enrichment and reranking.
+- **Document Intelligence:** Asynchronous ingestion using FastAPI, Celery, Redis, IBM Docling and Azure Document Intelligence.
+- **Agentic AI:** LangGraph workflows with tool calling, conversational memory and task orchestration.
+- **Meeting Intelligence:** Transcript processing, summarization and action-item extraction.
+- **Production AI Operations:** Rate limiting, audit logging and Langfuse-based LLM observability.
 
 ---
 
-<!-- Tech Stack -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;Tech Stack
+## Featured AI Projects
 
-<div align="center">
+### [GitHired](https://github.com/Atharva1479/GitHired) — AI Career Automation Platform
+
+An end-to-end career platform integrating intelligent job discovery, application tracking, referral management, ATS resume scoring, AI mock interviews and personalized learning.
+
+- Voice-enabled AI agent with tool calling, Gemini/Groq and local Ollama fallback.
+- ElevenLabs text-to-speech and Whisper speech-to-text.
+- ML-powered ATS scoring using Word2Vec and MiniLM embeddings.
+- Parallel job aggregation, circuit breakers, caching and background processing.
+- Full-stack implementation with Next.js, FastAPI and PostgreSQL.
+
+### [GitTalk AI](https://github.com/Atharva1479/GitTalk-AI) — Repository Intelligence
+
+RAG-powered chatbot for querying GitHub repositories using LangChain, Gemini, Pinecone, FastAPI and React. [Live demo](https://git-talk-ai.vercel.app/)
+
+### [AI E-Commerce](https://github.com/Atharva1479/AI-Ecommerce-Platform)
+
+Machine learning-powered product recommendations and smart bundling using Python, Django and Scikit-learn.
+
+---
+
+## Tech Stack
 
 | Domain | Technologies |
 |:---|:---|
-| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) |
-| **APIs** | ![REST](https://img.shields.io/badge/REST-FF6F00?style=flat-square&logo=postman&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) |
-| **GenAI** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=chainlink&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-000?style=flat-square&logo=ai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000?style=flat-square&logo=pinecone&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/K8s-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
-
-</div>
-
-<br/>
+| **Languages** | ![Python](https://img.shields.io/badge/Python-1a56db?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1a56db?style=flat-square) ![Java](https://img.shields.io/badge/Java-1a56db?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-1a56db?style=flat-square) |
+| **GenAI & Agents** | ![LangChain](https://img.shields.io/badge/LangChain-1a56db?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1a56db?style=flat-square) ![CrewAI](https://img.shields.io/badge/CrewAI-1a56db?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-1a56db?style=flat-square) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-1a56db?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-1a56db?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-1a56db?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1a56db?style=flat-square) |
+| **RAG & Retrieval** | ![RAG](https://img.shields.io/badge/RAG-1a56db?style=flat-square) ![Hybrid Retrieval](https://img.shields.io/badge/Hybrid_Retrieval-1a56db?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-1a56db?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-1a56db?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-1a56db?style=flat-square) |
+| **Evaluation & Observability** | ![DeepEval](https://img.shields.io/badge/DeepEval-1a56db?style=flat-square) ![Ragas](https://img.shields.io/badge/Ragas-1a56db?style=flat-square) ![Langfuse](https://img.shields.io/badge/Langfuse-1a56db?style=flat-square) ![LangSmith](https://img.shields.io/badge/LangSmith-1a56db?style=flat-square) |
+| **AI/ML & Voice** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1a56db?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-1a56db?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-1a56db?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-1a56db?style=flat-square) |
+| **Vector & Graph Databases** | ![Qdrant](https://img.shields.io/badge/Qdrant-1a56db?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-1a56db?style=flat-square) ![Neo4j](https://img.shields.io/badge/Neo4j-1a56db?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-1a56db?style=flat-square) ![Chroma](https://img.shields.io/badge/Chroma-1a56db?style=flat-square) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-1a56db?style=flat-square) ![Celery](https://img.shields.io/badge/Celery-1a56db?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-1a56db?style=flat-square) ![Pytest](https://img.shields.io/badge/Pytest-1a56db?style=flat-square) ![REST](https://img.shields.io/badge/REST-1a56db?style=flat-square) ![gRPC](https://img.shields.io/badge/gRPC-1a56db?style=flat-square) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a56db?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-1a56db?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1a56db?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-1a56db?style=flat-square) |
+| **Cloud & DevOps** | ![Azure](https://img.shields.io/badge/Azure-1a56db?style=flat-square) ![Azure Container Apps](https://img.shields.io/badge/Azure_Container_Apps-1a56db?style=flat-square) ![Key Vault](https://img.shields.io/badge/Key_Vault-1a56db?style=flat-square) ![ACR](https://img.shields.io/badge/ACR-1a56db?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1a56db?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI%2FCD-1a56db?style=flat-square) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-1a56db?style=flat-square) ![React](https://img.shields.io/badge/React-1a56db?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-1a56db?style=flat-square) |
 
 ---
 
@@ -203,7 +147,7 @@ tracks:
 
 <br/>
 
-**Building systems that scale. Shipping code that matters.**
+**Building reliable AI systems that solve real-world business problems.**
 
 <br/>
 
