@@ -19,12 +19,12 @@
 
 ## About Me
 
-AI Engineer with 1.5+ years of experience building and deploying production-grade Generative AI, Agentic AI, RAG and LLM-powered enterprise solutions. I focus on intelligent automation, multi-agent systems, document intelligence, AI evaluation and reliable cloud deployment.
+AI Engineer with 1.7+ years of experience building and deploying production-grade Generative AI, Agentic AI, RAG and LLM-powered enterprise solutions. I focus on intelligent automation, multi-agent systems, document intelligence, AI evaluation and reliable cloud deployment.
 
 ```yaml
 name: Atharva Jamdar
 role: AI & ML Consultant @ Gauri Technologies
-experience: 1.5+ years
+experience: 1.7+ years
 location: Pune, India
 education: PG Diploma (CDAC) | B.E. Computer Engineering (AISSMS)
 focus:
