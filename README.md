@@ -109,35 +109,27 @@ Machine learning-powered product recommendations and smart bundling using Python
 ---
 
 <!-- GitHub Stats -->
-## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ris/giphy.gif" width="28"> &nbsp;GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Atharva1479&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=1a56db&text_color=c9d1d9&ring_color=10b981" />
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Atharva1479&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=1a56db&text_color=c9d1d9&ring_color=10b981" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Atharva1479&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9" />
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Atharva1479&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9" />
-</picture>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Atharva1479&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva1479&layout=compact&theme=github_dark&hide_border=true" />
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Atharva1479&theme=dark&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=c9d1d9&dates=6e7681)](https://git.io/streak-stats)
+<img width="70%" src="https://streak-stats.demolab.com?user=Atharva1479&theme=dark&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=10b981" />
 
 </div>
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Atharva1479&theme=github-compact&hide_border=true&bg_color=0d1117&color=c9d1d9&line=10b981&point=1a56db&area=true&area_color=10b981)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atharva1479&theme=github-compact&hide_border=true" />
 
 </div>
-
-<br/>
-
 ---
 
 <!-- Footer -->
