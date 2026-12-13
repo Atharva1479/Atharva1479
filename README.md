@@ -130,7 +130,6 @@ Machine learning-powered product recommendations and smart bundling using Python
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atharva1479&theme=github-compact&hide_border=true" />
 
 </div>
----
 
 <!-- Footer -->
 <div align="center">
